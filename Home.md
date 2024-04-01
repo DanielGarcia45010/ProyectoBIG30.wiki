@@ -13,5 +13,5 @@
 | **Enfoque analítico (Descripción del requerimiento desde el punto de vista de aprendizaje automático) e incluya las técnicas y algoritmos que propone utilizar** | Utilización de algoritmos de machine learning para personalizar recomendaciones y optimizar la oferta de servicios turísticos. Se propone utilizar algoritmos de clasificación para segmentar a los turistas según sus preferencias, y algoritmos de optimización para mejorar la asignación de recursos. |
 | **Organización y rol dentro de ella que se beneficia con la oportunidad definida** | Ministerio de Turismo, Oficinas de Promoción Turística, Empresas de Servicios Turísticos.                                                                                                                             |
 | **Contacto con experto externo al proyecto y detalles de la planeación** | Colaboración con experto en marketing turístico. Reunión programada para el 30 de mayo de 2024.                                                                                                                       |
-                                                                                                  |
+
 
