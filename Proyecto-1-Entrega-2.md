@@ -12,3 +12,5 @@
 [Código Back Turismo Site G30](https://github.com/DanielGarcia45010/ProyectoBIG30/tree/main/Proyecto1_Entrega2/hotel-calification-ui)
 
 [Código Front Turismo Site G30](https://github.com/DanielGarcia45010/ProyectoBIG30/tree/main/Proyecto1_Entrega2/turismo_site)
+
+# Video Proyecto 1 Entrega 2
