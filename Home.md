@@ -16,3 +16,6 @@
 
 [Informe Proyecto G30.docx](https://github.com/DanielGarcia45010/ProyectoBIG30/files/15049878/Informe.Proyecto.G30.docx)
 
+#Video Entrega 2
+
+[Video](https://youtu.be/iCC8qrUZkoc)
